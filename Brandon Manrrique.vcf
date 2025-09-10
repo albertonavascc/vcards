@@ -1,0 +1,13 @@
+BEGIN:VCARD
+VERSION:3.0
+PRODID:-//Apple Inc.//macOS 15.6.1//EN
+N:Manrrique;Brandon;;;
+FN:Brandon Manrrique
+ORG:V2K Panamá;
+TITLE:Ventas y Operaciones
+EMAIL;type=INTERNET;type=pref:brandon.manrique@v2kpanama.com
+TEL;type=CELL;type=VOICE;type=pref:+507 6609 9938
+ADR;type=WORK;type=pref:;;Ph Medical Plaza;Chitré;Herrera;;Panamá
+item1.URL;type=pref:https://www.v2kpanama.com
+item1.X-ABLabel:_$!<HomePage>!$_
+END:VCARD
